@@ -6,6 +6,9 @@
 ![Sample Three](https://raw.githubusercontent.com/jarlen/PhotoEdit/master/sample_2.gif)
 
 
+APK  [apk链接](https://github.com/jarlen/PhotoEdit/blob/master/photoedit.apk)
+
+
 * 如有需要，可以联系我。
 
 QQ: 791415371

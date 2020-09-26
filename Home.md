@@ -11,6 +11,8 @@ APK  [apk链接](https://raw.githubusercontent.com/jarlen/PhotoEdit/master/photo
 
 # 丰富版  
 
+APK  [apk链接](https://raw.githubusercontent.com/jarlen/PhotoEdit/master/ext/safe-image-edit.apk)
+
 ![](https://raw.githubusercontent.com/jarlen/PhotoEdit/master/ext/device-2020-09-26-115705.png)
 
 ![](https://raw.githubusercontent.com/jarlen/PhotoEdit/master/ext/device-2020-09-26-115750.png)

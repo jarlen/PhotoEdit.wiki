@@ -11,15 +11,15 @@ APK  [apk链接](https://raw.githubusercontent.com/jarlen/PhotoEdit/master/photo
 
 # 丰富版  
 
-![Sample Two](https://raw.githubusercontent.com/jarlen/PhotoEdit/master/ext/device-2020-09-26-115705.png)
+![](https://raw.githubusercontent.com/jarlen/PhotoEdit/master/ext/device-2020-09-26-115705.png)
 
-![Sample Two](https://raw.githubusercontent.com/jarlen/PhotoEdit/master/ext/device-2020-09-26-115750.png)
+![](https://raw.githubusercontent.com/jarlen/PhotoEdit/master/ext/device-2020-09-26-115750.png)
 
-![Sample Two](https://raw.githubusercontent.com/jarlen/PhotoEdit/master/ext/device-2020-09-26-115819.png)
+![](https://raw.githubusercontent.com/jarlen/PhotoEdit/master/ext/device-2020-09-26-115819.png)
 
-![Sample Two](https://raw.githubusercontent.com/jarlen/PhotoEdit/master/ext/device-2020-09-26-115859.png)
+![](https://raw.githubusercontent.com/jarlen/PhotoEdit/master/ext/device-2020-09-26-115859.png)
 
-![Sample Two](https://raw.githubusercontent.com/jarlen/PhotoEdit/master/ext/device-2020-09-26-115928.png)
+![](https://raw.githubusercontent.com/jarlen/PhotoEdit/master/ext/device-2020-09-26-115928.png)
 
 *  源码是本人通过业余时间研得出，考虑成本问题，源码暂不外泄，如有需要，可以联系我购买和合作。
 

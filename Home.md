@@ -8,6 +8,8 @@
 
 APK  [apk链接](https://raw.githubusercontent.com/jarlen/PhotoEdit/master/photoedit.apk)
 
+源码开放:https://github.com/jarlen/CameraAndPhotoEdit
+
 
 # 丰富版  
 
